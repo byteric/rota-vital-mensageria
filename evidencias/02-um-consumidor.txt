@@ -1,0 +1,29 @@
+$ python produtor.py --fila guias-evidencia-1-cc7e
+Fila guias-evidencia-1-cc7e: 21 mensagens enviadas (20 validas + 1 invalida)
+Mensagem invalida MessageId=015e3e5b-e2f8-4396-a466-b77ca5d8e78b
+
+[Terminal 1]
+$ python -u consumidor.py --fila guias-evidencia-1-cc7e
+22:38:07.597 PID=24200 AGUARDANDO fila=guias-evidencia-1-cc7e
+22:38:08.487 PID=24200 ACK guia=G-R-001 hospital=H-Recife tentativa=1
+22:38:08.694 PID=24200 ACK guia=G-R-002 hospital=H-Recife tentativa=1
+22:38:08.900 PID=24200 ACK guia=G-R-003 hospital=H-Recife tentativa=1
+22:38:09.107 PID=24200 ACK guia=G-R-004 hospital=H-Recife tentativa=1
+22:38:09.313 PID=24200 ACK guia=G-R-005 hospital=H-Recife tentativa=1
+22:38:09.519 PID=24200 ACK guia=G-R-006 hospital=H-Recife tentativa=1
+22:38:09.726 PID=24200 ACK guia=G-R-007 hospital=H-Recife tentativa=1
+22:38:09.932 PID=24200 ACK guia=G-R-008 hospital=H-Recife tentativa=1
+22:38:10.140 PID=24200 ACK guia=G-R-009 hospital=H-Recife tentativa=1
+22:38:10.346 PID=24200 ACK guia=G-R-010 hospital=H-Recife tentativa=1
+22:38:10.554 PID=24200 ACK guia=G-R-011 hospital=H-Recife tentativa=1
+22:38:10.760 PID=24200 ACK guia=G-R-012 hospital=H-Recife tentativa=1
+22:38:10.968 PID=24200 ACK guia=G-R-013 hospital=H-Recife tentativa=1
+22:38:11.174 PID=24200 ACK guia=G-R-014 hospital=H-Recife tentativa=1
+22:38:11.383 PID=24200 ACK guia=G-R-015 hospital=H-Recife tentativa=1
+22:38:11.592 PID=24200 ACK guia=G-R-016 hospital=H-Recife tentativa=1
+22:38:11.799 PID=24200 ACK guia=G-R-017 hospital=H-Recife tentativa=1
+22:38:12.007 PID=24200 ACK guia=G-R-018 hospital=H-Recife tentativa=1
+22:38:12.215 PID=24200 ACK guia=G-R-019 hospital=H-Recife tentativa=1
+22:38:12.424 PID=24200 ACK guia=G-R-020 hospital=H-Recife tentativa=1
+22:38:12.428 PID=24200 SEM ACK MessageId=015e3e5b-e2f8-4396-a466-b77ca5d8e78b ApproximateReceiveCount=1 motivo=requisicaoId ausente ou invalido
+22:38:27.450 PID=24200 SEM ACK MessageId=015e3e5b-e2f8-4396-a466-b77ca5d8e78b ApproximateReceiveCount=2 motivo=requisicaoId ausente ou invalido

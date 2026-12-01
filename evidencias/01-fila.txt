@@ -1,0 +1,12 @@
+$ docker ps --filter name=rota-vital-mensageria
+CONTAINER ID   IMAGE                           COMMAND                  CREATED          STATUS          PORTS                      NAMES
+ea9f2c65caa4   softwaremill/elasticmq-native   "/sbin/tini -- /opt/…"   13 minutes ago   Up 13 minutes   127.0.0.1:9324->9324/tcp   rota-vital-mensageria
+
+$ curl.exe -s http://127.0.0.1:9324/health
+OK
+
+$ python fila.py --fila guias-evidencia-1-cc7e
+Fila Standard: http://localhost:9324/000000000000/guias-evidencia-1-cc7e | VisibilityTimeout=15 s
+
+$ python fila.py --fila guias-evidencia-2-50d0
+Fila Standard: http://localhost:9324/000000000000/guias-evidencia-2-50d0 | VisibilityTimeout=15 s
